@@ -1,0 +1,9 @@
+# Never publish secrets or build output.
+.env
+.env.*
+*.key
+*.pem
+node_modules/
+out/
+cache/
+artifacts/
