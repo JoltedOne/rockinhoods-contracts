@@ -1,0 +1,2 @@
+# Contracts are compiled from LF sources: CRLF changes the metadata hash, and Blockscout verification with it.
+* text=auto eol=lf
