@@ -1,6 +1,6 @@
 # Rockinhoods — Smart Contracts
 
-> **Repository scope.** This repository holds the Solidity contracts that run the Rockinhoods game economy on Robinhood Chain (chain id 4663). The WebGL frontend, the 3D asset pipelines and the server are maintained in a private repository to protect IP. Read-only access is available to Arbitrum and Robinhood Chain reviewers on request: **[CONTACT]**.
+> **Repository scope.** This repository holds the Solidity contracts that run the Rockinhoods game economy on Robinhood Chain (chain id 4663). The WebGL frontend, the 3D asset pipelines and the server are maintained in a private repository to protect IP. Read-only access is available to Arbitrum and Robinhood Chain reviewers on request: [@JoltedJeremy](https://x.com/JoltedJeremy) on X, or JoltedDesigns@gmail.com.
 
 ## Overview
 
@@ -62,7 +62,7 @@ Every contract is self-contained (no imports), so the source in this repository 
 | `RockinhoodSplit` | — | `0x38B87C77012733182fAD5517efa9D550Ae9d9905` | Revenue split with no owner. Payees and shares are fixed in the constructor. Pays out when ETH arrives. A payee that refuses ETH is skipped and can claim later, so it never blocks the others. | [Blockscout](https://robinhoodchain.blockscout.com/address/0x38B87C77012733182fAD5517efa9D550Ae9d9905) |
 | `RockinhoodMarket` (Phase 1) | — | `0x7842D10bb9299a070213d2bC67A0CBF8aDEc1f77` | Atomic listings: the token and the payment move in one `buy()`. The creator fee is a constant, not a setter. Deployed with CREATE2, one market per collection contract. | [Blockscout](https://robinhoodchain.blockscout.com/address/0x7842D10bb9299a070213d2bC67A0CBF8aDEc1f77) |
 | `RockinhoodMarket` (Phase 2) | — | `0x2c772D59669832A9b73fE25eB2e537fAA5b4a6e4` | The same source, deployed for the Phase 2 collection. | [Blockscout](https://robinhoodchain.blockscout.com/address/0x2c772D59669832A9b73fE25eB2e537fAA5b4a6e4) |
-| `RockinhoodHeist` | — | `[HEIST ADDRESS]` | The burn-to-claim vault. It has no function that moves a card out. Weights are read from `RockinhoodCards.printOf` and locked before the first round. A round starts only when the owner starts it from the admin panel; until then nothing can be burned. Players claim their payout themselves, so a single wallet that refuses ETH blocks nobody. | [Blockscout]([HEIST BLOCKSCOUT LINK]) |
+| `RockinhoodHeist` | — | Not yet deployed | The burn-to-claim vault, finished and tested here, deployed once its launch is ready. It has no function that moves a card out. Weights are read from `RockinhoodCards.printOf` and locked before the first round. A round starts only when the owner starts it from the admin panel; until then nothing can be burned. Players claim their payout themselves, so a single wallet that refuses ETH blocks nobody. | — |
 
 **External contracts the system uses (not in this repository):**
 - the Rockinhood collections, which are SeaDrop ERC-721A clones: Phase 1 at `0x21fb040821f67BdDD9dA1aB185cce87818dE73f0` and Phase 2 at `0x81C0CA58d53dEF6AA183Bf5340b4149C3cc39C6c`;
@@ -112,7 +112,7 @@ The suite was checked against deliberate mutations (a changed fee, a removed dea
 
 ## Security posture
 
-- **Automated scan:** RootCrak, 96% (free tier). A full scan with a public report is to follow: **[ROOTCRAK REPORT LINK]**.
+- **Automated scan:** RootCrak, 96% (free tier). A full scan with a public report will follow.
 - **Nothing to trust in a dependency.** No contract imports another file, so the deployed bytecode compiles from these sources alone, and `npm run check:deployed` proves it.
 - **Caps rather than permissions.**
   - The Bakery bounds every settlement batch and every day's Fresh Bread withdrawals.
@@ -129,6 +129,14 @@ The suite was checked against deliberate mutations (a changed fee, a removed dea
   - The server re-simulates every scored run before anything is settled.
   - Ledger tables are append-only at the database level.
   - Admin and settler keys are separate addresses from the treasury and the prize float.
+
+## Who builds this
+
+Rockinhoods is designed, drawn and built by Jeremy ([@JoltedJeremy](https://x.com/JoltedJeremy)), an artist working on chain since the early NFT platforms.
+
+- **Live:** [rockinhoods.com](https://rockinhoods.com), with the Sherwood Park Fair at [rockinhoods.com/fair](https://rockinhoods.com/fair).
+- **Also:** the front end of [Ape City](https://apecity.wtf), a 3D city for the Ape Hood community, built with Reido, who did the back end. The fair is entered from Ape City, and its crowd is Ape City's apes.
+- **Contact:** [@JoltedJeremy](https://x.com/JoltedJeremy) on X, or JoltedDesigns@gmail.com.
 
 ## Repository layout
 
