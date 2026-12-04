@@ -132,8 +132,9 @@ The suite was checked against deliberate mutations (a changed fee, a removed dea
 
 ## Who builds this
 
-Rockinhoods is designed, drawn and built by Jeremy ([@JoltedJeremy](https://x.com/JoltedJeremy)), an artist working on chain since the early NFT platforms.
+Rockinhoods is designed, drawn and built by Jeremy ([@JoltedJeremy](https://x.com/JoltedJeremy)), a 3D artist in crypto since 2017 and making NFT art since late 2020.
 
+- **Earlier work:** Crypto Crystals, 1/1 3D crystal renders sculpted from real crystal structures (Rarible, OpenSea, then Foundation), and work on Hic Et Nunc. Art for Refracted Visions / Mainstream Orbit on the Fractal Visions marketplace, part of Soneium's Season 1 quest launch on Galxe, which sold 18.6k NFTs.
 - **Live:** [rockinhoods.com](https://rockinhoods.com), with the Sherwood Park Fair at [rockinhoods.com/fair](https://rockinhoods.com/fair).
 - **Also:** the front end of [Ape City](https://apecity.wtf), a 3D city for the Ape Hood community, built with Reido, who did the back end. The fair is entered from Ape City, and its crowd is Ape City's apes.
 - **Contact:** [@JoltedJeremy](https://x.com/JoltedJeremy) on X, or JoltedDesigns@gmail.com.
